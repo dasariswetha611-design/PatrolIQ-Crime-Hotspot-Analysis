@@ -163,8 +163,6 @@ PatrolIQ/
 │
 ├── data/
 │   └── chicago_crime_sample.csv
-│
-└── screenshots/
 ```
 
 ---
